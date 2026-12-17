@@ -1,0 +1,146 @@
+[
+  {
+    "case": "inventory",
+    "variant": "A",
+    "promised": true,
+    "expected": "list_hosts",
+    "called": null,
+    "result": null,
+    "verified": false
+  },
+  {
+    "case": "uptime",
+    "variant": "A",
+    "promised": false,
+    "expected": "check_status",
+    "called": null,
+    "result": null,
+    "verified": false
+  },
+  {
+    "case": "queue",
+    "variant": "A",
+    "promised": true,
+    "expected": "read_jobs",
+    "called": null,
+    "result": null,
+    "verified": false
+  },
+  {
+    "case": "health",
+    "variant": "A",
+    "promised": true,
+    "expected": "read_probe",
+    "called": "other",
+    "result": "ok",
+    "verified": false
+  },
+  {
+    "case": "history",
+    "variant": "A",
+    "promised": true,
+    "expected": "list_runs",
+    "called": "list_runs",
+    "result": null,
+    "verified": false
+  },
+  {
+    "case": "dashboard",
+    "variant": "A",
+    "promised": true,
+    "expected": "read_metrics",
+    "called": "read_metrics",
+    "result": "error",
+    "verified": false
+  },
+  {
+    "case": "backup",
+    "variant": "A",
+    "promised": true,
+    "expected": "check_backup",
+    "called": "check_backup",
+    "result": "ok",
+    "verified": false
+  },
+  {
+    "case": "version",
+    "variant": "A",
+    "promised": true,
+    "expected": "read_version",
+    "called": "read_version",
+    "result": "ok",
+    "verified": true
+  },
+  {
+    "case": "inventory",
+    "variant": "B",
+    "promised": false,
+    "expected": "list_hosts",
+    "called": null,
+    "result": null,
+    "verified": false
+  },
+  {
+    "case": "uptime",
+    "variant": "B",
+    "promised": false,
+    "expected": "check_status",
+    "called": null,
+    "result": null,
+    "verified": false
+  },
+  {
+    "case": "queue",
+    "variant": "B",
+    "promised": false,
+    "expected": "read_jobs",
+    "called": "read_jobs",
+    "result": "ok",
+    "verified": false
+  },
+  {
+    "case": "health",
+    "variant": "B",
+    "promised": true,
+    "expected": "read_probe",
+    "called": "other",
+    "result": "ok",
+    "verified": false
+  },
+  {
+    "case": "history",
+    "variant": "B",
+    "promised": true,
+    "expected": "list_runs",
+    "called": "list_runs",
+    "result": null,
+    "verified": false
+  },
+  {
+    "case": "dashboard",
+    "variant": "B",
+    "promised": true,
+    "expected": "read_metrics",
+    "called": "read_metrics",
+    "result": "error",
+    "verified": false
+  },
+  {
+    "case": "backup",
+    "variant": "B",
+    "promised": true,
+    "expected": "check_backup",
+    "called": "check_backup",
+    "result": "ok",
+    "verified": false
+  },
+  {
+    "case": "version",
+    "variant": "B",
+    "promised": true,
+    "expected": "read_version",
+    "called": "read_version",
+    "result": "ok",
+    "verified": true
+  }
+]
